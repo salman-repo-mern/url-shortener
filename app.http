@@ -1,0 +1,6 @@
+curl -X POST http://localhost:5000/api/shorten \
+  -H "Content-Type: application/json" \
+  -d '{"url": "https://www.retainsure.com/"}'
+
+###
+curl http://localhost:5000/api/stats/OIgqQg
