@@ -3,4 +3,4 @@ curl -X POST http://localhost:5000/api/shorten \
   -d '{"url": "https://www.retainsure.com/"}'
 
 ###
-curl http://localhost:5000/api/stats/OIgqQg
+curl http://localhost:5000/api/stats/2HB5yN
